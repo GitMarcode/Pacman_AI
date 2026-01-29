@@ -1,0 +1,31 @@
+# Fichiers et dossiers à ignorer pour un projet Java
+# Compilés Java
+*.class
+bin/
+
+# Fichiers de log
+*.log
+
+# Dossiers temporaires
+__pycache__/
+*.pyc
+*.pyo
+*.tmp
+*.swp
+
+# IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Javadoc générée
+/doc/javadoc/
+
+# Autres
+*.bak
